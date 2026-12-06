@@ -5,10 +5,12 @@
   <meta charset="UTF-8">
   <link href="{% static 'css/main.css' %}" rel="stylesheet">
   {% block css %}{% endblock %}
-  <title>{% block title %}Default title{% endblock %}</title>
+  <title>{% block title %}Kindergarden{% endblock %}</title>
 </head>
 <body>
+  {% include "part/header.html" %}
   {% block content %}{% endblock %}
+  {% include "part/footer.html" %}
 
   {% block js %}{% endblock %}
 </body>
