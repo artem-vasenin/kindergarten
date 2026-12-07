@@ -50,7 +50,8 @@ body {
         display: flex;
         justify-content: space-between;
         align-items: center;
-        padding: 16px;
+        padding-top: 16px;
+        padding-bottom: 16px;
     }
     .header__list {
         margin: 0;
@@ -86,13 +87,15 @@ body {
 .container {
     max-width: 1440px;
     margin: 0 auto;
+    padding: 0 16px;
 }
 
 /* --- footer --- */
 .footer {
     background-color: var(--footer-bg);
     color: var(--color-light);
-    padding: 16px;
+    padding-top: 16px;
+    padding-bottom: 16px;
 
     .footer__row {
         display: flex;
