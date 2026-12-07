@@ -1,3 +1,28 @@
+{% load static %}
 <header class="header">
-  Header
+  <nav class="nav container">
+    <a href="{% url 'home:details' %}" class="header__logo logo">
+      <img class="header__logo-img logo__img" src="{% static 'img/logo.png' %}" alt="Logo">
+    </a>
+    <ul class="header__list">
+      <li class="header__list-item">
+        <a href="#" class="header__list-link">Новости</a>
+      </li>
+      <li class="header__list-item">
+        <a href="#" class="header__list-link">Коллектив</a>
+      </li>
+      <li class="header__list-item">
+        <a href="#" class="header__list-link">Расписание</a>
+      </li>
+      <li class="header__list-item">
+        <a href="#" class="header__list-link">Документы</a>
+      </li>
+      <li class="header__list-item">
+        <a href="#" class="header__list-link">Материалы</a>
+      </li>
+      <li class="header__list-item">
+        <a href="#" class="header__list-link">Контакты</a>
+      </li>
+    </ul>
+  </nav>
 </header>
