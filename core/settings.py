@@ -39,6 +39,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     # custom
     'apps.home.apps.HomeConfig',
+    'apps.shared.apps.SharedConfig',
 ]
 
 MIDDLEWARE = [
