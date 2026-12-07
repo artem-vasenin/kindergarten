@@ -1,0 +1,89 @@
+
+/* =========================================
+   CSS Reset
+   ========================================= */
+
+/* Единая модель размеров */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* Убираем стандартные отступы */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Базовые настройки страницы */
+html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
+body {
+    min-height: 100vh;
+    line-height: 1.5;
+}
+
+/* Медиаэлементы */
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+img {
+    height: auto;
+}
+
+/* Элементы форм наследуют шрифт */
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+/* Текстовые поля */
+textarea {
+    resize: vertical;
+}
+
+/* Длинные слова не ломают разметку */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    overflow-wrap: break-word;
+}
+
+/* Убираем стандартные маркеры у списков только при явном указании role="list" */
+ul[role="list"],
+ol[role="list"] {
+    list-style: none;
+}
+
+/* Якоря и заголовки при прокрутке */
+:target {
+    scroll-margin-block: 1rem;
+}
+
+/* Уважение системных настроек анимации */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

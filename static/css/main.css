@@ -1,4 +1,12 @@
-* {
-    padding: 0;
-    margin: 0;
+:root {
+    --color-yellow-light: #FDF6EC;
+    --color-yellow: #FFEDB7;
+    --color-green-light: #E2EFCA;
+    --color-green: #9EB378;
+    --color-red-light: #FF7C7C;
+    --color-red: #FF6B4D;
+    --color-red-dark: #E65C3E;
+    --color-lavanda: #CABBE9;
+    --color-dark: #444444;
+    --color-light: #ffffff;
 }
