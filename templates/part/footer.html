@@ -1,3 +1,59 @@
+{% load static %}
 <footer class="footer">
-  Footer
+  <div class="footer__row container">
+    <div class="footer__col">
+      <a href="{% url 'home:details' %}" class="footer__logo logo">
+        <img class="footer__logo-img logo__img" src="{% static 'img/logo.png' %}" alt="Logo">
+      </a>
+      <ul class="social">
+        <li class="social__item">
+          <a href="https://vk.com" class="social__link">
+            <i class="fa-brands fa-vk social__icon"></i>
+          </a>
+        </li>
+        <li class="social__item">
+          <a href="https://tg.me" class="social__link">
+            <i class="fa-brands fa-telegram social__icon"></i>
+          </a>
+        </li>
+        <li class="social__item">
+          <a href="https://whatsapp.com" class="social__link">
+            <i class="fa-brands fa-whatsapp social__icon"></i>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <ul class="footer__list">
+        <li class="footer__list-item">
+          <a href="{% url 'home:details' %}" class="footer__list-link">Коллектив</a>
+        </li>
+        <li class="footer__list-item">
+          <a href="{% url 'home:details' %}" class="footer__list-link">Расписание</a>
+        </li>
+        <li class="footer__list-item">
+          <a href="{% url 'home:details' %}" class="footer__list-link">Документы</a>
+        </li>
+        <li class="footer__list-item">
+          <a href="{% url 'home:details' %}" class="footer__list-link">Материалы</a>
+        </li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <ul class="footer__list">
+        <li class="footer__list-item">
+          ЯНАО, г.Ноябрьск, ул.Ленина 21
+        </li>
+        <li class="footer__list-item">
+          Пн-Пт с 8:00 до 20:00
+        </li>
+        <li class="footer__list-item">
+          <a href="tel:88009999999" class="footer__list-link">8 (800) 999-99-99</a>
+        </li>
+        <li class="footer__list-item">
+          <a href="mailto:sad@mail.ru" class="footer__list-link">sad@mail.ru</a>
+        </li>
+      </ul>
+    </div>
+  </div>
 </footer>

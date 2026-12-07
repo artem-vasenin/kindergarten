@@ -1,4 +1,9 @@
+from django.http import HttpResponse, HttpRequest
 from django.shortcuts import render
+from django.views import View
 
-def index(request):
-    return render(request,'home/details.html')
+
+class DetailsView(View):
+    """ Контроллер главной страницы """
+    def get(self, request: HttpRequest) -> HttpResponse:
+        return render(request, 'home/details.html')

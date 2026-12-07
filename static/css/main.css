@@ -14,10 +14,8 @@
     --font-n: Nunito;
 
     --header-bg: var(--color-green);
-}
 
-* {
-    font-family: var(--font-m), sans-serif;
+    --footer-bg: var(--color-green);
 }
 
 html, body {
@@ -26,8 +24,25 @@ html, body {
 
 body {
     background-color: var(--color-yellow-light);
+    color: var(--color-dark);
+    font-family: var(--font-m), sans-serif;
+    display: flex;
+    flex-direction: column;
+    font-size: 16px;
 }
 
+/* --- logo --- */
+.logo {
+    display: inline-block;
+    width: 36px;
+
+    .logo__img {
+        max-width: 100%;
+        line-height: 1;
+    }
+}
+
+/* --- header --- */
 .header {
     background-color: var(--header-bg);
 
@@ -50,5 +65,89 @@ body {
     }
     .header__list-link {
         color: var(--color-light);
+        display: inline-flex;
+        padding-bottom: 3px;
+        text-decoration: none;
+        border-bottom: 2px solid transparent;
+        transition: border-color .3s;
+
+        &:hover {
+            border-color: var(--color-light);
+            transition: border-color .5s;
+        }
+    }
+}
+
+/* --- main --- */
+.main {
+    flex: 1;
+}
+
+.container {
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+/* --- footer --- */
+.footer {
+    background-color: var(--footer-bg);
+    color: var(--color-light);
+    padding: 16px;
+
+    .footer__row {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+    }
+    .footer__col {
+        &:first-child {
+            flex: 0 0 200px;
+            max-width: 200px;
+        }
+        &:nth-child(2) {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+        }
+        &:last-child {
+            flex: 0 0 300px;
+            max-width: 300px;
+        }
+    }
+    .social {
+        padding: 30px 0 0;
+        margin: 0;
+        display: flex;
+        gap: 10px;
+
+        .social__item {
+            list-style: none;
+        }
+
+        .social__icon {
+            font-size: 30px;
+            line-height: 1;
+            color: var(--color-yellow);
+        }
+    }
+    .footer__list {
+        padding: 0;
+        margin: 0;
+        list-style: none;
+    }
+    .footer__list-item {
+        padding: 5px 0 3px;
+    }
+    .footer__list-link {
+        display: inline-flex;
+        text-decoration: none;
+        border-bottom: 2px solid transparent;
+        transition: border-color .3s;
+        color: var(--color-light);
+
+        &:hover {
+            border-color: var(--color-light);
+            transition: border-color .5s;
+        }
     }
 }
