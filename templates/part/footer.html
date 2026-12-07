@@ -3,7 +3,7 @@
   <div class="footer__row container">
     <div class="footer__col">
       <a href="{% url 'home:details' %}" class="footer__logo logo">
-        <img class="footer__logo-img logo__img" src="{% static 'img/logo.png' %}" alt="Logo">
+        <img class="footer__logo-img logo__img" src="{{ site_settings.logo.url }}" alt="{{ site_settings.title }}">
       </a>
       <ul class="social">
         <li class="social__item">

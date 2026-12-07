@@ -2,7 +2,7 @@
 <header class="header">
   <nav class="nav container">
     <a href="{% url 'home:details' %}" class="header__logo logo">
-      <img class="header__logo-img logo__img" src="{% static 'img/logo.png' %}" alt="Logo">
+      <img class="header__logo-img logo__img" src="{{ site_settings.logo.url }}" alt="{{ site_settings.title }}">
     </a>
     <ul class="header__list">
       <li class="header__list-item">
