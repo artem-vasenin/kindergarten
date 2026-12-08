@@ -1,9 +1,7 @@
-from django.http import HttpResponse, HttpRequest
-from django.shortcuts import render
-from django.views import View
+from django.views.generic import TemplateView
 
 
-class DetailsView(View):
+class DetailsView(TemplateView):
     """ Контроллер главной страницы """
-    def get(self, request: HttpRequest) -> HttpResponse:
-        return render(request, 'home/details.html')
+    template_name = 'home/details.html'
+    extra_context = {'title': 'Главная страница', 'test': 'Привет Site'}
